@@ -1,0 +1,38 @@
+data:
+  second_root: "/path/to/SECOND"
+  whu_root: "/path/to/WHU-GCD"
+  rule_maps_root: "/path/to/rule_maps"
+  image_size: 512
+  num_workers: 4
+
+training:
+  epochs: 200
+  batch_size: 16
+  learning_rate: 0.0002
+  beta1: 0.5
+  beta2: 0.999
+
+loss_weights:
+  adv: 1.0
+  geo: 0.3
+  pe: 0.2
+
+wgan:
+  lambda_gp: 10
+  n_critic: 5
+
+phased:
+  pre_train_epochs: 50
+  fine_tune1_epochs: 70
+  fine_tune2_epochs: 80
+  flat_terrain_only: true
+
+rules:
+  building_distance_threshold: 50
+  road_overlap_threshold: 0.7
+  slope_threshold: 15
+  ppd_sigma: 0.15
+  ecological_buffer: 500
+
+seeds: [42, 123, 456, 789, 1024]
+labeled_ratios: [0.1, 0.3, 0.5, 1.0]
