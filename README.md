@@ -38,16 +38,6 @@ datasets/
 └── ...
 ```
 
-## Train
-```bash
-# Train on SECOND dataset with 100% labeled data
-python training/train.py --dataset SECOND --labeled_ratio 1.0 --seed 42
-
-# Train on SECOND dataset with 10% labeled data
-python training/train.py --dataset SECOND --labeled_ratio 0.1 --seed 42
-```
-The configs can be modified in config.yaml.
-
 ## Test
 ```
 python evaluation/evaluate.py --dataset SECOND --checkpoint checkpoints/model.pth
@@ -61,5 +51,5 @@ The configs can be modified in config.yaml.
 ## Random Seeds
 42, 123, 456, 789, 1024 (5 runs)
 
-## Contact
-polaris_bw@163.com
+## Note
+This repository contains some source code and data used in research projects. Meanwhile, the manuscript is still under review, and the complete code and model weights will be made public once the manuscript is published and the overall research is completed.
